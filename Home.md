@@ -1,1 +1,1 @@
-Welcome to the Auri wiki!
+![](https://github.com/crescent-scroll/auri/wiki/image/auri.png)
