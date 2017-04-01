@@ -10,7 +10,7 @@ Auri is not a way to make setups tamper-proof - it only ensures that Arch Linux 
 
 Moreover, Auri is not about freezing the current state of a machine and making further changes impossible. In fact, Auri provides a mechanism to still make non-volatile alterations such as updates in a controlled environment.
 
-Auri is also not a portable software solution, as it heavily relies on the Arch Linux way of [Initial RAM filesystem](https://wiki.archlinux.org/index.php/Mkinitcpio) generation. Therefore, Auri is only available on [Arch Linux-based distributions](https://wiki.archlinux.org/index.php/Arch-based_distributions).
+Auri is also not a portable software solution, as it heavily relies on the Arch Linux way of [Initial RAM Filesystem](https://wiki.archlinux.org/index.php/Mkinitcpio) generation. Therefore, Auri is only available on [Arch Linux-based distributions](https://wiki.archlinux.org/index.php/Arch-based_distributions).
 
 # Why use Auri?
 
